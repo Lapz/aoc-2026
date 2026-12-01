@@ -40,7 +40,7 @@ impl Solution for Day1 {
     fn run() -> Result<(), String> {
         let maybe_file = File::open("data/day1.txt");
 
-        if let Err(e) = maybe_file {
+        if let Err(_) = maybe_file {
             return Err("Failed to find input file for day1".into());
         }
 
