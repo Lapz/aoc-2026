@@ -73,11 +73,7 @@ impl Solution for Day1 {
             }
         }
 
-        let mut result = 1;
-
-        for entry in &heap {
-            result *= entry.key
-        }
+        let result: i32 = heap.iter().map(|entry| entry.key).product();
 
         println!("result {:#?}", result);
 
