@@ -1,0 +1,14 @@
+src/day1.rs
+  h_819c9b6f37e65b 76
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "3a8ae53a4371220b7c683ec02297aa468e4b1752",
+  "prompts": {},
+  "humans": {
+    "h_819c9b6f37e65b": {
+      "author": "Lenard Pratt <l3np27@gmail.com>"
+    }
+  }
+}
