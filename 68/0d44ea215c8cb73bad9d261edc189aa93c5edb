@@ -1,0 +1,30 @@
+2025/data/day1.test.txt
+  h_819c9b6f37e65b 1-10
+2025/data/day1.txt
+  h_819c9b6f37e65b 1-4177
+data/day2.test.txt
+  h_819c9b6f37e65b 1
+data/day2.txt
+  h_819c9b6f37e65b 1
+src/day1.rs
+  h_819c9b6f37e65b 40
+src/day1_2025.rs
+  h_819c9b6f37e65b 1-122
+src/day2.rs
+  h_819c9b6f37e65b 1-55
+src/main.rs
+  h_819c9b6f37e65b 4-5,9-53
+src/solution.rs
+  h_819c9b6f37e65b 1-2
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "680d44ea215c8cb73bad9d261edc189aa93c5edb",
+  "prompts": {},
+  "humans": {
+    "h_819c9b6f37e65b": {
+      "author": "Lenard Pratt <l3np27@gmail.com>"
+    }
+  }
+}
