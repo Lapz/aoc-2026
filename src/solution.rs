@@ -1,3 +1,3 @@
-pub trait Solution {
-    fn run() -> Result<(), String>;
+pub trait Solution<T = ()> {
+    fn run(&self) -> Result<T, String>;
 }

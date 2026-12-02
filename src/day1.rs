@@ -37,7 +37,7 @@ impl PartialOrd for Entry {
 const K: usize = 3;
 
 impl Solution for Day1 {
-    fn run() -> Result<(), String> {
+    fn run(&self) -> Result<(), String> {
         let maybe_file = File::open("data/day1.txt");
 
         if let Err(_) = maybe_file {
