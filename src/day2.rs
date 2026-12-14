@@ -1,13 +1,38 @@
 use std::{
+    collections::{
+        HashMap,
+        hash_map::{self, *},
+    },
     fs::File,
     io::{BufRead, BufReader},
+    ops::Not,
 };
 
 use crate::solution::Solution;
 
 pub struct Day2 {
     pub input_path: &'static str,
-    pub instructions: &'static str,
+    pub instructions: String,
+}
+
+impl Day2 {
+    pub fn rearrange(&mut self) {
+        let mut output = String::new();
+
+        let mut freq = HashMap::new();
+
+        for char in self.instructions.chars() {
+            freq.entry(char).and_modify(|freq| *freq += 1).or_insert(1);
+        }
+
+        for color in vec!['r', 'v', 'b', 'g', 'y', 'o'] {
+            if let Some(freq) = freq.get(&color) {
+                output.push_str(&color.to_string().repeat(*freq));
+            }
+        }
+
+        self.instructions = output;
+    }
 }
 
 impl Solution<i32> for Day2 {
